@@ -1,0 +1,118 @@
+<!-- Esse é o meu projeto-->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Junho Verde - Conscientização Ambiental</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>Junho Verde</h1>
+            <p class="tagline">Conectar a razão à ação para proteger nossa casa comum.</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="nav-container">
+            <a href="#sobre">A Campanha</a>
+            <a href="#historia">Origem</a>
+            <a href="#quiz">Desafio Eco</a>
+            <a href="#atitudes">Guia Prático</a>
+            <a href="#engajar">Participe</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        
+        <section id="sobre" class="card">
+            <h2>O que é o Junho Verde?</h2>
+            <p>O <strong>Junho Verde</strong> é um movimento de reflexão profunda sobre o impacto humano na Terra. Instituído para convergir com o <em>Dia Mundial do Meio Ambiente</em> (5 de junho), o mês inteiro é desenhado para fomentar debates, espalhar conhecimento e, acima de tudo, exigir atitudes práticas de governos, empresas e de cada um de nós.</p>
+            <p>O objetivo central é lembrar que os recursos naturais são finitos e que o equilíbrio dos ecossistemas é o que garante a nossa própria sobrevivência, a segurança alimentar e a saúde pública mundial.</p>
+        </section>
+
+        <section id="historia" class="card">
+            <h2>Por que Junho? Entenda a Origem</h2>
+            <p>A escolha do mês de junho está diretamente ligada à <strong>Conferência de Estocolmo</strong>, realizada pelas Nações Unidas em junho de 1972. Esse evento foi o primeiro grande marco na diplomacia ambiental internacional, onde líderes mundiais finalmente reconheceram que o desenvolvimento econômico não pode acontecer às custas da destruição do planeta.</p>
+            <blockquote>
+                "A proteção e o melhoramento do meio ambiente humano é uma questão fundamental que afeta o bem-estar dos povos e o desenvolvimento econômico do mundo inteiro." <br>
+                <small>— Declaração de Estocolmo, 1972</small>
+            </blockquote>
+        </section>
+
+        <section id="quiz" class="card">
+            <h2>Desafio Junho Verde 🌍</h2>
+            <p class="quiz-instrucao">Teste seus conhecimentos ambientais abaixo:</p>
+            
+            <div class="quiz-container">
+                <div class="quiz-item">
+                    <p class="pergunta">1. Quanto tempo, em média, uma garrafa PET de plástico leva para se decompor na natureza?</p>
+                    <div class="opcoes">
+                        <button class="opcao-btn" onclick="verificarResposta(this, false, 'Até 100 anos é muito tempo, mas o plástico dura ainda mais!')">Até 100 anos</button>
+                        <button class="opcao-btn" onclick="verificarResposta(this, true, 'Correto! O plástico PET pode passar de 400 anos poluindo o ambiente.')">Mais de 400 anos</button>
+                        <button class="opcao-btn" onclick="verificarResposta(this, false, 'Infelizmente, ele não desaparece tão rápido quanto 10 anos.')">Cerca de 10 anos</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+
+                <div class="quiz-item">
+                    <p class="pergunta">2. Qual destas atitudes consome MAIS água de forma invisível no dia a dia?</p>
+                    <div class="opcoes">
+                        <button class="opcao-btn" onclick="verificarResposta(this, false, 'Gasta bastante, mas há um vilão maior na cadeia de produção.')">Deixar a torneira aberta por 5 minutos</button>
+                        <button class="opcao-btn" onclick="verificarResposta(this, true, 'Correto! São necessários cerca de 15 mil litros de água para produzir apenas 1kg de carne bovina.')">O consumo excessivo de carne bovina (pegada hídrica)</button>
+                        <button class="opcao-btn" onclick="verificarResposta(this, false, 'Lavar o carro gasta muita água, mas a produção industrial de alimentos supera.')">Lavar o carro com mangueira</button>
+                    </div>
+                    <div class="feedback"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="atitudes" class="card">
+            <h2>Guia Prático de Sustentabilidade Urbana</h2>
+            <p>Transformar a sociedade exige que comecemos transformando nossa rotina. Veja como você pode liderar essa mudança:</p>
+            
+            <div class="dica-item">
+                <h4>1. Repense o Consumo de Alimentos</h4>
+                <p>A produção industrial consome vastas áreas de terra e água. Adotar a "Segunda-feira Sem Carne" ou priorizar produtores locais reduz drasticamente a sua pegada de carbono.</p>
+            </div>
+
+            <div class="dica-item">
+                <h4>2. Mobilidade Inteligente</h4>
+                <p>Sempre que possível, troque o carro pelo transporte público, bicicleta ou caminhadas. Menos motores nas ruas significam um ar mais puro nas cidades.</p>
+            </div>
+
+            <div class="dica-item">
+                <h4>3. Recusa e Redução</h4>
+                <p>Antes de reciclar, o foco deve ser <strong>recusar</strong> o que é desnecessário (como embalagens excessivas) e <strong>reduzir</strong> o desperdício de comida e bens materiais.</p>
+            </div>
+        </section>
+
+        <section id="engajar" class="card">
+            <h2>Faça Parte da Mudança</h2>
+            <p>Inscreva-se para receber informativos sobre mutirões de plantio de árvores e dicas de sustentabilidade na sua região.</p>
+            
+            <form onsubmit="event.preventDefault(); alert('Obrigado pelo interesse! Juntos pelo meio ambiente.');">
+                <div class="form-group">
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" placeholder="Digite seu nome" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" placeholder="seuemail@exemplo.com" required>
+                </div>
+                <button type="submit" class="btn-submit">Enviar Compromisso</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Campanha de Conscientização Junho Verde</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
